@@ -1,0 +1,13 @@
+{
+  "name": "Signal Starter Mod",
+  "version": "1.0.0",
+  "recipes": [
+    {
+      "id": "overclock_torch",
+      "outputItem": "torch",
+      "outputCount": 4,
+      "ingredients": { "wood": 1, "crystal": 1 },
+      "label": "Overclock Torch x4"
+    }
+  ]
+}

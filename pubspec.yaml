@@ -1,0 +1,11 @@
+name: hexwild
+description: A terminal survival/crafting sandbox in Dart with a live binary, packet, and memory inspector.
+version: 0.1.0
+repository: https://github.com/liamkubicki/hexwild
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0
